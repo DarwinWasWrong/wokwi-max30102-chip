@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "author": "Darwin WasWrong",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "chip-max30102", "id": "ppg1", "top": -144, "left": 134.4, "attrs": {} }
+  ],
+  "connections": [
+    [ "ppg1:VIN", "uno:5V", "red", [ "h0" ] ],
+    [ "ppg1:GND", "uno:GND.1", "black", [ "h0" ] ],
+    [ "ppg1:SCL", "uno:A5.2", "green", [ "h0" ] ],
+    [ "ppg1:SDA", "uno:A4.2", "blue", [ "h0" ] ]
+  ],
+  "dependencies": { "chip-max30102": "github:DarwinWasWrong/wokwi-max30102-chip@1.0.0" }
+}
