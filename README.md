@@ -112,6 +112,11 @@ Tested in Wokwi with an Arduino Uno and the SparkFun MAX3010x library:
 - The overflow counter saturates at 31.
 - In shutdown no samples are made, and sampling starts again on wake-up.
 
+## Credits
+
+Written by Claude (Anthropic's AI model, using Claude Code), working with
+Darwin WasWrong.
+
 ## License
 
 MIT
